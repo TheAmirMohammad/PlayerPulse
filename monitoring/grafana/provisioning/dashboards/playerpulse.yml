@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: playerpulse
+    folder: PlayerPulse
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
