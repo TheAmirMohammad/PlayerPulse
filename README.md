@@ -150,7 +150,7 @@ one null run in twenty will look like an effect, and the A/A rate is the number 
 - Online features are refreshed by the batch job, not streamed.
 - PSI on ~1,000 active players is noisy: some features reach `warn` without any shift (ADR 0004).
 - Deletion does not retrain the model; the admin token is a shared secret, not real auth.
-- Docker images and the compose stack were written but not run on the development machine (no Docker there);
+- Docker images and the compose stack were written but never run: Docker is installed on the development machine but its daemon was not running, so the image build and compose were never exercised;
   the Redis store is tested with fakeredis only.
 
 ## What I would do next
